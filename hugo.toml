@@ -1,5 +1,4 @@
-baseURL = 'https://fernandogrimaldosanchez.github.io//'
-languageCode = 'es-es'
+baseURL = 'https://fernando_technology.github.io/'
 title = 'Observability por Fernando'
 theme = 'PaperMod'
 
