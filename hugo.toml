@@ -1,0 +1,30 @@
+baseURL = 'https://fernando_technology.github.io/'
+languageCode = 'es-es'
+title = 'Observability por Fernando'
+theme = 'PaperMod'
+
+[params]
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+[params.homeInfoParams]
+  Title = 'Bienvenido a mi blog'
+  Content = 'Notas y experiencias sobre Linux, observabilidad, arquitectura IT y tecnología.'
+
+[[menu.main]]
+  name = 'Artículos'
+  url = '/posts/'
+  weight = 10
+
+[[menu.main]]
+  name = 'Categorías'
+  url = '/categories/'
+  weight = 20
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
